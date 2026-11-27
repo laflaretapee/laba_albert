@@ -1,6 +1,6 @@
 # Лабораторная работа № 2. Статистический анализ взаимосвязи (Вариант 4)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/lab2-statistical-analysis/blob/main/lab2_var4_analysis.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/laflaretapee/laba_albert/blob/main/lab2_var4_analysis.ipynb)
 
 > **Уфимский университет науки и технологий (УУНиТ)**  
 > Кафедра автоматизированных систем управления  
